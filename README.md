@@ -22,7 +22,7 @@ on gold market behaviour.
 
 - Gold appreciated **488%** from January 2010 ($1,226/oz) to its 2024 peak ($2,389/oz)
 - The **COVID-19 demand shock** (March 2020) caused the sharpest single-week price drop
-  in the dataset — a 12% decline — before triggering a safe-haven rally to a then-record
+  in the dataset, a 12% decline before triggering a safe-haven rally to a then-record
   $2,067/oz by August 2020
 - The **Russia-Ukraine war** (February 2022) drove a sustained price floor above $1,800/oz
   as investors priced in prolonged geopolitical risk
