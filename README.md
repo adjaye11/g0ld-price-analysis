@@ -93,8 +93,8 @@ This analysis is directly applicable to roles in:
 - **Auditing & financial services** — commodity exposure assessment, risk reporting
 - **Investment & trading** — market timing, trend analysis, volatility modelling
 
-The analytical approach used here — cleaning raw market data, engineering features,
-identifying structural trends, and presenting findings in a business-ready dashboard —
+The analytical approach used here - cleaning raw market data, engineering features,
+identifying structural trends, and presenting findings in a business-ready dashboard,
 mirrors the workflow used by data analysts at firms including Newmont Ghana, Gold Fields,
 PwC Ghana, and Deloitte West Africa.
 
