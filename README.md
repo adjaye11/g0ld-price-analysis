@@ -1,4 +1,4 @@
-# Gold Price Market Analysis (2010–2024)
+# Gold Price Market Analysis (2010–2025)
 
 An end-to-end data analysis project examining 14 years of daily gold price movements,
 built to demonstrate applied data analytics skills relevant to the mining and financial services sectors.
@@ -12,7 +12,7 @@ mining operators including Newmont, Gold Fields, and AngloGold Ashanti. Understa
 what drives gold price volatility — and when — is critical for financial planning, hedging
 strategy, and operational decision-making across the mining value chain.
 
-This project analyses daily XAU/USD price data from 2010 to 2024, identifying long-term
+This project analyses daily XAU/USD price data from 2010 to 2025, identifying long-term
 trends, seasonal patterns, and the impact of major geopolitical and macroeconomic events
 on gold market behaviour.
 
@@ -80,7 +80,7 @@ gold-price-analysis/
 **Data source:** XAU/USD Historical Price Data — Kaggle
 (Original source: forex market data, daily OHLCV format)
 
-**Analysis period:** 1 January 2010 – December 2024
+**Analysis period:** 1 January 2010 – December 2025
 **Data points:** ~3,650 trading days
 
 ---
