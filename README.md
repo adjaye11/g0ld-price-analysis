@@ -9,7 +9,7 @@ built to demonstrate applied data analytics skills relevant to the mining and fi
 
 Gold is the cornerstone commodity of Ghana's economy and a key revenue driver for major
 mining operators including Newmont, Gold Fields, and AngloGold Ashanti. Understanding
-what drives gold price volatility — and when — is critical for financial planning, hedging
+what drives gold price volatility, and when it is critical for financial planning, hedging
 strategy, and operational decision-making across the mining value chain.
 
 This project analyses daily XAU/USD price data from 2010 to 2025, identifying long-term
